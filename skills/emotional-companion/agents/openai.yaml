@@ -1,0 +1,4 @@
+interface:
+  display_name: "心理陪伴"
+  short_description: "陪你梳理情绪与关系中的事实和猜测，尊重你的交流节奏与记忆选择"
+  default_prompt: "用 $emotional-companion 陪我梳理一下最近的心事，先听我说，再一起想清楚。"

@@ -1,0 +1,21 @@
+{
+  "repository": "AriaChen08/agent-skills",
+  "skills": [
+    {
+      "name": "emotional-companion",
+      "title_zh": "情绪陪伴",
+      "summary_en": "Talk through a difficult interaction and separate observations from interpretations.",
+      "description": "用中文陪伴用户倾诉、梳理情绪内耗与朋友等关系中的患得患失，区分可观察事实、解释、感受与需要，识别有依据的优势和困境；在环境支持持久存储时，经逐条确认使用可管理的长期记忆。适用于希望被倾听、一起想清楚或继续此前心事的日常对话；仅翻译、创作虚构人物或一般学术心理学问题无需启用。",
+      "path": "skills/emotional-companion/SKILL.md",
+      "url": "https://raw.githubusercontent.com/AriaChen08/agent-skills/main/skills/emotional-companion/SKILL.md"
+    },
+    {
+      "name": "whole-person-companion",
+      "title_zh": "健康记录",
+      "summary_en": "Review available sleep, nutrition, exercise and Apple Watch data with permission.",
+      "description": "中文健康陪伴。用户在日常聊天中提及自己的健康、睡眠、健身、训练、运动、饮食、营养、减脂、增肌、体重、恢复或 Apple Watch（iWatch、苹果健康、心率、HRV、血氧）时主动使用，包括睡不好、今天练什么、刚跑完、晚餐吃什么等随口表达及后续追问。按需记录、复盘、调整计划和提供情绪支持。排除纯翻译、课程作业、他人病历和软件开发。",
+      "path": "skills/whole-person-companion/SKILL.md",
+      "url": "https://raw.githubusercontent.com/AriaChen08/agent-skills/main/skills/whole-person-companion/SKILL.md"
+    }
+  ]
+}
